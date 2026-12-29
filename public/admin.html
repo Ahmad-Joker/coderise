@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin — CodeRise</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="logo"><span class="logo-mark"><span>C</span></span> CodeRise</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/courses">Courses</a>
+      <a href="/admin" class="active">Admin</a>
+    </div>
+    <div class="nav-cta"></div>
+  </div>
+</nav>
+
+<main>
+  <div class="container">
+    <div id="admin-content">
+      <p class="mono" style="color: var(--ghost);">Loading…</p>
+    </div>
+  </div>
+</main>
+
+<!-- Modal for editing -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="modal">
+    <!-- filled by admin.js -->
+  </div>
+</div>
+
+<script src="/js/api.js"></script>
+<script src="/js/auth-state.js"></script>
+<script src="/js/page-transition.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard — CodeRise</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="logo"><span class="logo-mark"><span>C</span></span> CodeRise</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/courses">Courses</a>
+      <a href="/dashboard" class="active">Dashboard</a>
+    </div>
+    <div class="nav-cta"></div>
+  </div>
+</nav>
+
+<main>
+<div class="corner-3d" data-corner-3d="box"></div>
+  <div class="container">
+    <div id="dash-content">
+      <p class="mono" style="color: var(--ghost);">Loading…</p>
+    </div>
+  </div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r160/three.min.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/auth-state.js"></script>
+<script src="/js/cursor.js"></script>
+<script src="/js/page-transition.js"></script>
+<script src="/js/stat-counter.js"></script>
+<script src="/js/three-corner.js"></script>
+<script src="/js/dashboard.js"></script>
+</body>
+</html>

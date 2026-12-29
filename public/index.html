@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CodeRise — Learn to code, beautifully.</title>
+  <meta name="description" content="A beginner-friendly coding playground with real Python, real feedback, and zero gatekeeping." />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="logo">
+      <span class="logo-mark"><span>C</span></span>
+      CodeRise
+    </a>
+    <div class="nav-links">
+      <a href="/" class="active">Home</a>
+      <a href="/courses">Courses</a>
+      <a href="/dashboard">Dashboard</a>
+    </div>
+    <div class="nav-cta"></div>
+  </div>
+</nav>
+
+<!-- ===== HERO with 3D + code window mockup ===== -->
+<section class="hero">
+  <!-- Three.js renders into this div -->
+  <div id="hero-3d" class="hero-3d-mount"></div>
+
+  <!-- Foreground content, two-column asymmetric layout -->
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-tag">
+        <span class="pulse"></span>
+        no sign-up · real python · claude tutor
+      </div>
+
+      <h1 class="hero-title" data-cursor="big">
+        <span class="line"><span>code that</span></span>
+        <span class="line"><span class="holo-text" style="font-style: italic; font-weight: 200;">hits different.</span></span>
+      </h1>
+
+      <p class="hero-sub">
+        Two real courses. Six lessons. Zero gatekeeping.<br />
+        Write actual Python in your browser, get warm feedback from Claude,
+        and walk away with code that runs.
+      </p>
+
+      <div class="hero-cta">
+        <a href="/courses" class="btn btn-primary btn-lg btn-arrow"><span>browse courses</span><span class="arrow-slide">→</span></a>
+        <a href="#why" class="btn btn-ghost btn-lg">why coderise?</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-count="6">6</div>
+          <div class="hero-stat-label">lessons</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-count="2">2</div>
+          <div class="hero-stat-label">languages</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">0<span class="hero-stat-tiny">★</span></div>
+          <div class="hero-stat-label">sign-ups required</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">∞</div>
+          <div class="hero-stat-label">free forever</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!-- Glass code window mockup that "types" itself -->
+      <div class="code-window" data-cursor="hover">
+        <div class="code-window-head">
+          <span class="code-window-dot r"></span>
+          <span class="code-window-dot y"></span>
+          <span class="code-window-dot g"></span>
+          <span class="code-window-name">hello.py</span>
+          <span class="code-window-status">▶ running</span>
+        </div>
+        <div class="code-window-body">
+          <pre class="code-window-code"><span class="code-line"><span class="code-num">1</span><span class="cmt"># your first program at coderise</span></span>
+<span class="code-line"><span class="code-num">2</span><span class="kw">def</span> <span class="fn">greet</span>(name):</span>
+<span class="code-line"><span class="code-num">3</span>    <span class="kw">return</span> <span class="str">f"hi {name}, ready to code?"</span></span>
+<span class="code-line"><span class="code-num">4</span></span>
+<span class="code-line"><span class="code-num">5</span><span class="fn">print</span>(<span class="fn">greet</span>(<span class="str">"you"</span>))</span></pre>
+          <div class="code-window-output">
+            <span class="code-window-output-label">→ output</span>
+            <div class="code-window-output-text">hi you, ready to code?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating mini-cards over the code window for depth -->
+      <div class="hero-float-card hero-float-1">
+        <div class="hero-float-icon" style="background: rgba(196,245,59,.2); color: var(--lime);">✓</div>
+        <div>
+          <div class="hero-float-title">tests passing</div>
+          <div class="hero-float-sub">+40 xp</div>
+        </div>
+      </div>
+      <div class="hero-float-card hero-float-2">
+        <div class="hero-float-icon" style="background: rgba(255,45,146,.2); color: var(--pink);">✦</div>
+        <div>
+          <div class="hero-float-title">claude says</div>
+          <div class="hero-float-sub">"nice f-string"</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="arrow">↓</div>
+    scroll
+  </div>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span class="marquee-item">real python in your browser <span class="star">✦</span></span>
+    <span class="marquee-item">claude as your tutor <span class="star">✦</span></span>
+    <span class="marquee-item">no sign-up forever <span class="star">✦</span></span>
+    <span class="marquee-item">six lessons that teach <span class="star">✦</span></span>
+    <span class="marquee-item">free for everyone <span class="star">✦</span></span>
+  </div>
+  <div class="marquee-track" aria-hidden="true">
+    <span class="marquee-item">real python in your browser <span class="star">✦</span></span>
+    <span class="marquee-item">claude as your tutor <span class="star">✦</span></span>
+    <span class="marquee-item">no sign-up forever <span class="star">✦</span></span>
+    <span class="marquee-item">six lessons that teach <span class="star">✦</span></span>
+    <span class="marquee-item">free for everyone <span class="star">✦</span></span>
+  </div>
+</div>
+
+<!-- ===== COURSES PREVIEW ===== -->
+<section class="section" id="courses-preview" data-rail="courses">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">/ 01 — courses</span>
+      <h2 class="section-title" style="margin-top: 24px;">
+        two courses.<br /><em>built to actually finish.</em>
+      </h2>
+    </div>
+    <div class="courses-grid" id="home-courses-grid">
+      <!-- filled by home.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== PULL QUOTE — magazine-style moment between sections ===== -->
+<section class="pull-quote-section">
+  <div class="container">
+    <div class="pull-quote-divider">
+      <span class="pull-quote-dot"></span>
+      <span class="pull-quote-line"></span>
+      <span class="pull-quote-dot"></span>
+    </div>
+    <blockquote class="pull-quote reveal">
+      <span class="pull-quote-mark">"</span>
+      <span class="pull-quote-text">
+        the coding lesson<br />
+        you'll <em class="holo-text">actually finish.</em>
+      </span>
+    </blockquote>
+    <div class="pull-quote-meta reveal">
+      <span class="pull-quote-author">/ what people say after lesson 1</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INTERACTIVE CODE PLANET (3D) ===== -->
+<section class="section" id="explore" data-rail="explore">
+  <div class="container">
+    <div class="planet-section">
+      <div class="reveal">
+        <span class="eyebrow">/ 02 — explore</span>
+        <h2 class="section-title" style="margin-top: 24px;">
+          grab it.<br /><em>spin it.</em>
+        </h2>
+        <p class="mono" style="margin-top: 24px; max-width: 460px; color: var(--ghost); font-size: 14px; line-height: 1.7;">
+          Drag the planet to look around. Every symbol on it is a piece of syntax you'll meet
+          in your first three lessons. None of them are scary once you've used them once.
+        </p>
+        <div class="planet-legend">
+          <div><span class="legend-key" style="color: var(--lime);">{ }</span> blocks of code</div>
+          <div><span class="legend-key" style="color: var(--pink);">=</span> assignment</div>
+          <div><span class="legend-key" style="color: var(--cyan);">&lt; &gt;</span> html tags</div>
+          <div><span class="legend-key" style="color: var(--violet-glow);">;</span> end of statement</div>
+          <div><span class="legend-key" style="color: var(--lime);">/*</span> comments</div>
+          <div><span class="legend-key" style="color: var(--pink);">*</span> multiplication</div>
+        </div>
+      </div>
+      <div class="reveal" style="display: flex; justify-content: center;">
+        <!-- The 3D planet renders here -->
+        <div id="code-planet-mount" data-cursor="big"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== THE BOMB MOMENT — pinned scroll-driven 3D ===== -->
+<!-- 400vh tall section. Sticky child stays on screen while scroll drives 4 phases. -->
+<section class="bomb-section" id="bomb">
+  <div class="bomb-sticky">
+    <div id="bomb-3d" class="bomb-mount"></div>
+    <div class="bomb-overlay">
+      <span class="eyebrow bomb-eyebrow">/ scroll to watch</span>
+      <h2 class="bomb-title" id="bomb-title">
+        <span data-phase="0">a few <em class="holo-text">lines.</em></span>
+        <span data-phase="1" style="opacity:0;">that <em class="holo-text">build</em> something.</span>
+        <span data-phase="2" style="opacity:0;">that <em class="holo-text">break apart.</em></span>
+        <span data-phase="3" style="opacity:0;">and become a <em class="holo-text">skill.</em></span>
+      </h2>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="section" id="why" data-rail="features">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">/ 03 — what you get</span>
+      <h2 class="section-title" style="margin-top: 24px;">
+        everything,<br /><em>nothing else.</em>
+      </h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card span-3 reveal" style="grid-row: span 2;">
+        <span class="icon" style="color: var(--lime); font-size: 48px;">✦</span>
+        <h3 style="font-size: 36px; max-width: 380px;">lessons that aren't textbook chapters</h3>
+        <p style="font-size: 14px;">Short, focused, and built around the way real beginners actually learn. Read the idea, try the code, see it run, get feedback, move on.</p>
+      </div>
+      <div class="feature-card span-3 reveal">
+        <span class="icon">🐍</span>
+        <h3>real python, in your browser</h3>
+        <p>Pyodide runs actual CPython 3 on the page. Your code runs, your tests check it, errors are explained.</p>
+      </div>
+      <div class="feature-card span-3 reveal">
+        <span class="icon">✨</span>
+        <h3>claude as your tutor</h3>
+        <p>One click sends your code to Claude, who writes back a warm, specific nudge. Never the answer — always the idea.</p>
+      </div>
+      <div class="feature-card span-2 reveal">
+        <span class="icon" style="color: var(--cyan);">◆</span>
+        <h3>progress saved</h3>
+        <p>XP and streaks stored in MySQL.</p>
+      </div>
+      <div class="feature-card span-2 reveal">
+        <span class="icon" style="color: var(--violet-glow);">◇</span>
+        <h3>real exercises</h3>
+        <p>Small problems that build.</p>
+      </div>
+      <div class="feature-card span-2 dark reveal">
+        <span class="icon">∞</span>
+        <h3>free, forever</h3>
+        <p>No paywall. No trial. Ever.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="section" id="start" data-rail="start">
+  <div class="container">
+    <div class="glass-strong reveal" style="padding: 80px 32px; text-align: center; position: relative; overflow: hidden;">
+      <div style="position: absolute; inset: 0; background: radial-gradient(circle at 30% 0%, rgba(255,45,146,.4), transparent 50%), radial-gradient(circle at 70% 100%, rgba(196,245,59,.3), transparent 50%); pointer-events: none;"></div>
+      <h2 class="section-title" style="position: relative; font-size: clamp(48px, 7vw, 96px);">
+        your first<br />
+        <em class="holo-text">line of code</em><br />
+        <span style="color: var(--lime);">starts now.</span>
+      </h2>
+      <p class="mono" style="position: relative; max-width: 460px; margin: 32px auto; color: var(--ghost); font-size: 14px; line-height: 1.7;">
+        sign up in 10 seconds. or keep browsing — most of the site works without an account.
+      </p>
+      <div class="hero-cta" style="position: relative;">
+        <a href="/signup" class="btn btn-lime btn-lg">Sign up free</a>
+        <a href="/courses" class="btn btn-ghost btn-lg">Just browse →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="/" class="logo">
+        <span class="logo-mark"><span>C</span></span>
+        CodeRise
+      </a>
+      <p>The most beautiful, beginner-friendly coding playground on the internet.</p>
+    </div>
+    <div class="footer-col">
+      <h5>/ courses</h5>
+      <a href="/courses">All courses</a>
+      <a href="/courses">Python</a>
+      <a href="/courses">HTML & CSS</a>
+    </div>
+    <div class="footer-col">
+      <h5>/ site</h5>
+      <a href="/">Home</a>
+      <a href="/dashboard">Dashboard</a>
+      <a href="/login">Log in</a>
+    </div>
+    <div class="footer-col">
+      <h5>/ tech</h5>
+      <a href="https://nodejs.org" target="_blank" rel="noreferrer">Node.js + Express</a>
+      <a href="https://www.mysql.com" target="_blank" rel="noreferrer">MySQL</a>
+      <a href="https://threejs.org" target="_blank" rel="noreferrer">Three.js</a>
+      <a href="https://pyodide.org" target="_blank" rel="noreferrer">Pyodide</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 coderise · final project</span>
+    <span>built with html, css, js · node · mysql</span>
+  </div>
+</footer>
+
+<!-- ===== Three.js (CDN) ===== -->
+<!-- We pin to r127 because it's the last major version that ships a clean UMD build
+     where simply including the script gives you a global `window.THREE`. Everything
+     this project uses (geometries, lights, materials, points, sprites) exists in this
+     version. Newer Three (r161+) is ESM-only and would need an importmap. -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.127.0/build/three.min.js"></script>
+
+<!-- ===== App scripts ===== -->
+<script src="/js/api.js"></script>
+<script src="/js/auth-state.js"></script>
+<script src="/js/cursor.js"></script>
+<script src="/js/scroll-progress.js"></script>
+<script src="/js/page-transition.js"></script>
+<script src="/js/stat-counter.js"></script>
+<script src="/js/section-rail.js"></script>
+<script src="/js/three-hero.js"></script>
+<script src="/js/three-scroll-journey.js"></script>
+<script src="/js/three-code-planet.js"></script>
+<script src="/js/three-bomb.js"></script>
+<script src="/js/magnetic.js"></script>
+<script src="/js/particle-burst.js"></script>
+<script src="/js/text-scramble.js"></script>
+<script src="/js/home.js"></script>
+
+<script>
+  // Reveal-on-scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+
+</body>
+</html>

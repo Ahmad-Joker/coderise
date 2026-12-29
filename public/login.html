@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Log in — CodeRise</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="logo">
+      <span class="logo-mark"><span>C</span></span>
+      CodeRise
+    </a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/courses">Courses</a>
+    </div>
+    <div class="nav-cta"></div>
+  </div>
+</nav>
+
+<main>
+<div class="corner-3d" data-corner-3d="torus"></div>
+  <div class="auth-card">
+    <span class="eyebrow">/ welcome back</span>
+    <h1 style="margin-top: 16px;">Log <em class="holo-text" style="font-style:italic; font-weight:200;">in.</em></h1>
+    <p class="subtitle">Pick up where you left off.</p>
+
+    <div id="error" class="error-banner" style="display:none;"></div>
+
+    <form id="login-form" novalidate>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required />
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" autocomplete="current-password" required />
+      </div>
+      <button type="submit" class="btn btn-lime btn-block btn-lg" id="submit-btn">
+        Log in →
+      </button>
+    </form>
+
+    <div class="form-foot">
+      Don't have an account? <a href="/signup">Sign up</a>
+    </div>
+  </div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r160/three.min.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/auth-state.js"></script>
+<script src="/js/page-transition.js"></script>
+<script src="/js/three-corner.js"></script>
+<script src="/js/login.js"></script>
+</body>
+</html>

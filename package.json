@@ -1,0 +1,20 @@
+{
+  "name": "coderise",
+  "version": "1.0.0",
+  "description": "CodeRise — Learn to code, beautifully. Vanilla HTML/CSS/JS frontend, Express backend, MySQL.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "init-db": "node db/init.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-session": "^1.18.0",
+    "mysql2": "^3.11.3"
+  }
+}

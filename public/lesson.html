@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lesson — CodeRise</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="logo"><span class="logo-mark"><span>C</span></span> CodeRise</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/courses" class="active">Courses</a>
+      <a href="/dashboard">Dashboard</a>
+    </div>
+    <div class="nav-cta"></div>
+  </div>
+</nav>
+
+<main>
+  <div class="container">
+    <div id="lesson-content">
+      <p class="mono" style="color: var(--ghost);">Loading lesson…</p>
+    </div>
+  </div>
+</main>
+
+<!-- Pyodide loaded dynamically by lesson.js when needed -->
+<script src="/js/api.js"></script>
+<script src="/js/auth-state.js"></script>
+<script src="/js/page-transition.js"></script>
+<script src="/js/lesson.js"></script>
+</body>
+</html>
